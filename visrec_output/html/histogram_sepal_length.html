@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-9e9627d2a3bc73caeca6672a8c448570"}, "mark": {"type": "bar"}, "encoding": {"tooltip": {"aggregate": "count", "type": "quantitative"}, "x": {"bin": {"maxbins": 30}, "field": "sepal_length", "title": "sepal_length", "type": "quantitative"}, "y": {"aggregate": "count", "type": "quantitative"}}, "height": 400, "title": "Histogram: sepal_length", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-9e9627d2a3bc73caeca6672a8c448570": [{"index": 0, "sepal_length": 5.1}, {"index": 1, "sepal_length": 4.9}, {"index": 2, "sepal_length": 4.7}, {"index": 3, "sepal_length": 4.6}, {"index": 4, "sepal_length": 5.0}, {"index": 5, "sepal_length": 5.4}, {"index": 6, "sepal_length": 4.6}, {"index": 7, "sepal_length": 5.0}, {"index": 8, "sepal_length": 4.4}, {"index": 9, "sepal_length": 4.9}, {"index": 10, "sepal_length": 5.4}, {"index": 11, "sepal_length": 4.8}, {"index": 12, "sepal_length": 4.8}, {"index": 13, "sepal_length": 4.3}, {"index": 14, "sepal_length": 5.8}, {"index": 15, "sepal_length": 5.7}, {"index": 16, "sepal_length": 5.4}, {"index": 17, "sepal_length": 5.1}, {"index": 18, "sepal_length": 5.7}, {"index": 19, "sepal_length": 5.1}, {"index": 20, "sepal_length": 5.4}, {"index": 21, "sepal_length": 5.1}, {"index": 22, "sepal_length": 4.6}, {"index": 23, "sepal_length": 5.1}, {"index": 24, "sepal_length": 4.8}, {"index": 25, "sepal_length": 5.0}, {"index": 26, "sepal_length": 5.0}, {"index": 27, "sepal_length": 5.2}, {"index": 28, "sepal_length": 5.2}, {"index": 29, "sepal_length": 4.7}, {"index": 30, "sepal_length": 4.8}, {"index": 31, "sepal_length": 5.4}, {"index": 32, "sepal_length": 5.2}, {"index": 33, "sepal_length": 5.5}, {"index": 34, "sepal_length": 4.9}, {"index": 35, "sepal_length": 5.0}, {"index": 36, "sepal_length": 5.5}, {"index": 37, "sepal_length": 4.9}, {"index": 38, "sepal_length": 4.4}, {"index": 39, "sepal_length": 5.1}, {"index": 40, "sepal_length": 5.0}, {"index": 41, "sepal_length": 4.5}, {"index": 42, "sepal_length": 4.4}, {"index": 43, "sepal_length": 5.0}, {"index": 44, "sepal_length": 5.1}, {"index": 45, "sepal_length": 4.8}, {"index": 46, "sepal_length": 5.1}, {"index": 47, "sepal_length": 4.6}, {"index": 48, "sepal_length": 5.3}, {"index": 49, "sepal_length": 5.0}, {"index": 50, "sepal_length": 7.0}, {"index": 51, "sepal_length": 6.4}, {"index": 52, "sepal_length": 6.9}, {"index": 53, "sepal_length": 5.5}, {"index": 54, "sepal_length": 6.5}, {"index": 55, "sepal_length": 5.7}, {"index": 56, "sepal_length": 6.3}, {"index": 57, "sepal_length": 4.9}, {"index": 58, "sepal_length": 6.6}, {"index": 59, "sepal_length": 5.2}, {"index": 60, "sepal_length": 5.0}, {"index": 61, "sepal_length": 5.9}, {"index": 62, "sepal_length": 6.0}, {"index": 63, "sepal_length": 6.1}, {"index": 64, "sepal_length": 5.6}, {"index": 65, "sepal_length": 6.7}, {"index": 66, "sepal_length": 5.6}, {"index": 67, "sepal_length": 5.8}, {"index": 68, "sepal_length": 6.2}, {"index": 69, "sepal_length": 5.6}, {"index": 70, "sepal_length": 5.9}, {"index": 71, "sepal_length": 6.1}, {"index": 72, "sepal_length": 6.3}, {"index": 73, "sepal_length": 6.1}, {"index": 74, "sepal_length": 6.4}, {"index": 75, "sepal_length": 6.6}, {"index": 76, "sepal_length": 6.8}, {"index": 77, "sepal_length": 6.7}, {"index": 78, "sepal_length": 6.0}, {"index": 79, "sepal_length": 5.7}, {"index": 80, "sepal_length": 5.5}, {"index": 81, "sepal_length": 5.5}, {"index": 82, "sepal_length": 5.8}, {"index": 83, "sepal_length": 6.0}, {"index": 84, "sepal_length": 5.4}, {"index": 85, "sepal_length": 6.0}, {"index": 86, "sepal_length": 6.7}, {"index": 87, "sepal_length": 6.3}, {"index": 88, "sepal_length": 5.6}, {"index": 89, "sepal_length": 5.5}, {"index": 90, "sepal_length": 5.5}, {"index": 91, "sepal_length": 6.1}, {"index": 92, "sepal_length": 5.8}, {"index": 93, "sepal_length": 5.0}, {"index": 94, "sepal_length": 5.6}, {"index": 95, "sepal_length": 5.7}, {"index": 96, "sepal_length": 5.7}, {"index": 97, "sepal_length": 6.2}, {"index": 98, "sepal_length": 5.1}, {"index": 99, "sepal_length": 5.7}, {"index": 100, "sepal_length": 6.3}, {"index": 101, "sepal_length": 5.8}, {"index": 102, "sepal_length": 7.1}, {"index": 103, "sepal_length": 6.3}, {"index": 104, "sepal_length": 6.5}, {"index": 105, "sepal_length": 7.6}, {"index": 106, "sepal_length": 4.9}, {"index": 107, "sepal_length": 7.3}, {"index": 108, "sepal_length": 6.7}, {"index": 109, "sepal_length": 7.2}, {"index": 110, "sepal_length": 6.5}, {"index": 111, "sepal_length": 6.4}, {"index": 112, "sepal_length": 6.8}, {"index": 113, "sepal_length": 5.7}, {"index": 114, "sepal_length": 5.8}, {"index": 115, "sepal_length": 6.4}, {"index": 116, "sepal_length": 6.5}, {"index": 117, "sepal_length": 7.7}, {"index": 118, "sepal_length": 7.7}, {"index": 119, "sepal_length": 6.0}, {"index": 120, "sepal_length": 6.9}, {"index": 121, "sepal_length": 5.6}, {"index": 122, "sepal_length": 7.7}, {"index": 123, "sepal_length": 6.3}, {"index": 124, "sepal_length": 6.7}, {"index": 125, "sepal_length": 7.2}, {"index": 126, "sepal_length": 6.2}, {"index": 127, "sepal_length": 6.1}, {"index": 128, "sepal_length": 6.4}, {"index": 129, "sepal_length": 7.2}, {"index": 130, "sepal_length": 7.4}, {"index": 131, "sepal_length": 7.9}, {"index": 132, "sepal_length": 6.4}, {"index": 133, "sepal_length": 6.3}, {"index": 134, "sepal_length": 6.1}, {"index": 135, "sepal_length": 7.7}, {"index": 136, "sepal_length": 6.3}, {"index": 137, "sepal_length": 6.4}, {"index": 138, "sepal_length": 6.0}, {"index": 139, "sepal_length": 6.9}, {"index": 140, "sepal_length": 6.7}, {"index": 141, "sepal_length": 6.9}, {"index": 142, "sepal_length": 5.8}, {"index": 143, "sepal_length": 6.8}, {"index": 144, "sepal_length": 6.7}, {"index": 145, "sepal_length": 6.7}, {"index": 146, "sepal_length": 6.3}, {"index": 147, "sepal_length": 6.5}, {"index": 148, "sepal_length": 6.2}, {"index": 149, "sepal_length": 5.9}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

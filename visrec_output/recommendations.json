@@ -1,0 +1,225 @@
+{
+  "generated_at": "2026-06-06T08:36:51.144093",
+  "total_recommendations": 12,
+  "recommendations": [
+    {
+      "vis_type": "scatter",
+      "description": "Showing relationships between two numerical variables",
+      "rationale": "Showing relationships between two numerical variables | Columns: sepal_length, sepal_width, species | Goal: Explore relationships between numeric variables | Confidence: 1.00 | Perceptual score: 0.85 | Data fit: satisfied",
+      "columns_used": [
+        "sepal_length",
+        "sepal_width",
+        "species"
+      ],
+      "x_col": "sepal_length",
+      "y_col": "sepal_width",
+      "color_col": "species",
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 1.0,
+      "insight_type": "correlation_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'correlation_analysis' -> Type 'scatter'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "scatter",
+      "description": "Showing relationships between two numerical variables",
+      "rationale": "Showing relationships between two numerical variables | Columns: sepal_length, petal_length, species | Goal: Explore relationships between numeric variables | Confidence: 1.00 | Perceptual score: 0.85 | Data fit: satisfied",
+      "columns_used": [
+        "sepal_length",
+        "petal_length",
+        "species"
+      ],
+      "x_col": "sepal_length",
+      "y_col": "petal_length",
+      "color_col": "species",
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 1.0,
+      "insight_type": "correlation_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'correlation_analysis' -> Type 'scatter'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "scatter",
+      "description": "Showing relationships between two numerical variables",
+      "rationale": "Showing relationships between two numerical variables | Columns: sepal_length, petal_width, species | Goal: Explore relationships between numeric variables | Confidence: 1.00 | Perceptual score: 0.85 | Data fit: satisfied",
+      "columns_used": [
+        "sepal_length",
+        "petal_width",
+        "species"
+      ],
+      "x_col": "sepal_length",
+      "y_col": "petal_width",
+      "color_col": "species",
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 1.0,
+      "insight_type": "correlation_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'correlation_analysis' -> Type 'scatter'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "bar",
+      "description": "Comparing values across categories",
+      "rationale": "Comparing values across categories | Columns: species, sepal_length | Goal: Compare numeric values across categories | Confidence: 1.00 | Perceptual score: 0.92 | Data fit: satisfied",
+      "columns_used": [
+        "species",
+        "sepal_length"
+      ],
+      "x_col": "species",
+      "y_col": "sepal_length",
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 1.0,
+      "insight_type": "comparison_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'comparison_analysis' -> Type 'bar'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "bar",
+      "description": "Comparing values across categories",
+      "rationale": "Comparing values across categories | Columns: species, sepal_width | Goal: Compare numeric values across categories | Confidence: 1.00 | Perceptual score: 0.92 | Data fit: satisfied",
+      "columns_used": [
+        "species",
+        "sepal_width"
+      ],
+      "x_col": "species",
+      "y_col": "sepal_width",
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 1.0,
+      "insight_type": "comparison_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'comparison_analysis' -> Type 'bar'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "bar",
+      "description": "Comparing values across categories",
+      "rationale": "Comparing values across categories | Columns: species, petal_length | Goal: Compare numeric values across categories | Confidence: 1.00 | Perceptual score: 0.92 | Data fit: satisfied",
+      "columns_used": [
+        "species",
+        "petal_length"
+      ],
+      "x_col": "species",
+      "y_col": "petal_length",
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 1.0,
+      "insight_type": "comparison_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'comparison_analysis' -> Type 'bar'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "heatmap",
+      "description": "Correlation matrix or grid of values",
+      "rationale": "Correlation matrix or grid of values | Columns: sepal_length, sepal_width, petal_length | Goal: Explore relationships between numeric variables | Confidence: 1.00 | Perceptual score: 0.80 | Data fit: satisfied",
+      "columns_used": [
+        "sepal_length",
+        "sepal_width",
+        "petal_length",
+        "petal_width"
+      ],
+      "x_col": "['sepal_length', 'sepal_width', 'petal_length', 'petal_width']",
+      "y_col": null,
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 0.9999999999999999,
+      "insight_type": "correlation_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'correlation_analysis' -> Type 'heatmap'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "box",
+      "description": "Distribution comparison across categories",
+      "rationale": "Distribution comparison across categories | Columns: species, sepal_length | Goal: Compare numeric values across categories | Confidence: 0.99 | Perceptual score: 0.78 | Data fit: satisfied",
+      "columns_used": [
+        "species",
+        "sepal_length"
+      ],
+      "x_col": "species",
+      "y_col": "sepal_length",
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 0.9899999999999999,
+      "insight_type": "comparison_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'comparison_analysis' -> Type 'box'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "box",
+      "description": "Distribution comparison across categories",
+      "rationale": "Distribution comparison across categories | Columns: species, sepal_width | Goal: Compare numeric values across categories | Confidence: 0.99 | Perceptual score: 0.78 | Data fit: satisfied",
+      "columns_used": [
+        "species",
+        "sepal_width"
+      ],
+      "x_col": "species",
+      "y_col": "sepal_width",
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 0.9899999999999999,
+      "insight_type": "comparison_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'comparison_analysis' -> Type 'box'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "box",
+      "description": "Distribution comparison across categories",
+      "rationale": "Distribution comparison across categories | Columns: species, petal_length | Goal: Compare numeric values across categories | Confidence: 0.99 | Perceptual score: 0.78 | Data fit: satisfied",
+      "columns_used": [
+        "species",
+        "petal_length"
+      ],
+      "x_col": "species",
+      "y_col": "petal_length",
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 0.9899999999999999,
+      "insight_type": "comparison_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'comparison_analysis' -> Type 'box'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "histogram",
+      "description": "Distribution of a single numerical variable",
+      "rationale": "Distribution of a single numerical variable | Columns: sepal_length | Goal: Understand data distributions and spread | Confidence: 0.98 | Perceptual score: 0.82 | Data fit: satisfied",
+      "columns_used": [
+        "sepal_length"
+      ],
+      "x_col": "sepal_length",
+      "y_col": null,
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 0.98,
+      "insight_type": "distribution_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'distribution_analysis' -> Type 'histogram'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    },
+    {
+      "vis_type": "histogram",
+      "description": "Distribution of a single numerical variable",
+      "rationale": "Distribution of a single numerical variable | Columns: sepal_width | Goal: Understand data distributions and spread | Confidence: 0.98 | Perceptual score: 0.82 | Data fit: satisfied",
+      "columns_used": [
+        "sepal_width"
+      ],
+      "x_col": "sepal_width",
+      "y_col": null,
+      "color_col": null,
+      "size_col": null,
+      "facet_col": null,
+      "confidence_score": 0.98,
+      "insight_type": "distribution_analysis",
+      "genai_step": "DeepVIS Step 3 -> Goal 'distribution_analysis' -> Type 'histogram'",
+      "paper_reference": "KG4Vis(2022)+DeepVIS(2025)+MultiObjAlign(2026)"
+    }
+  ]
+}
